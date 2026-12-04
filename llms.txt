@@ -5,6 +5,7 @@
 ## Projects
 
 - [Downtown 101](https://xlt.pw/downtown-101/): 101 places to eat in downtown Manhattan, as a checklist. The full list is in the page as plain HTML. Source: https://github.com/xaviertorgerson/downtown-101
+- [Cold Sky](https://xlt.pw/cold-sky/): a research project on data centers in orbit: radiator physics, heat budget, fleet economics against ground data centers, benchmarks and a proof plan. Text and tables are plain HTML. Source: https://github.com/xaviertorgerson/cold-sky
 - [Murmuration](https://xlt.pw/murmuration/): a flock of starlings simulated in the browser. Source: https://github.com/xaviertorgerson/murmuration
 - [Shadowlite](https://xlt.pw/shadowlite/): a roguelike in the dark, where you see only what is lit.
 - [The Architecture of Story](https://xlt.pw/storytelling.html): an interactive course in narrative craft.
