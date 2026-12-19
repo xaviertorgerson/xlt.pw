@@ -19,3 +19,21 @@ This repo is a hosting mechanism, not a place where projects are documented.
   Projects list links to the new address.
 - Nothing on the site is invented: no made-up numbers, testimonials or claims. No trackers or ads.
 - Changes go in on a branch through a pull request to `main`. GitHub Pages publishes `main`.
+
+## What lives here, and what lives on variadicgroup.com
+
+xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the company. Decided 2026-12-18 (variadic-group `docs/decisions.md`, Sites and statuses).
+
+- **Here:** who Xavier is and what he is doing (`/about/`, `/now/`), his résumé (`/resume/` and its PDF), case studies of his
+  work (`/work/`, including Google and Variadic products), his writing (`/writing/`, first person) and his personal projects.
+- **There, not here:** Variadic's product pages, release notes ("we"), press and partner contact, anything about investors.
+- **Product statuses use three words everywhere:** **Launched** (anyone can use or buy it today), **Staging** (it has a
+  public page, a preview or a waitlist, and is not on sale yet) and **Incubating** (being designed and built; no public
+  page). variadicgroup.com states a Variadic product's status first; `/projects/` repeats it, and both change in the same
+  day. An Incubating product whose name is not cleared is described without its name.
+- **Single-operator tools** (Weather markets, Sidekick) appear on neither site.
+- **Private details stay off every page:** no phone number, personal email or home address. Public contact is
+  hello@variadicgroup.com, LinkedIn and GitHub. A résumé with a phone number is sent privately, never committed.
+- **`/now/` carries its date** and is updated at least monthly. `/resume/` and its PDF change together: edit
+  `resume/index.html`, then print it to `resume/xavier-torgerson-resume.pdf` (Chrome, Letter, no headers; one page).
+- The résumé, `/work/`, LinkedIn and `/about/` state the same titles and dates.
