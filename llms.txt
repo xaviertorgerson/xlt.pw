@@ -1,6 +1,6 @@
 # Xavier Torgerson
 
-> The personal site of Xavier Torgerson, a product engineer in San Francisco: backend, data and AI. He spent six years at Google on the ads go-to-market team and now runs Variadic Group (https://variadicgroup.com). The site holds his work, his writing, his résumé and his projects. Right now he is looking for his next team.
+> The personal site of Xavier Torgerson, a software engineer in San Francisco who builds software where the data, the money and the people using it meet. He spent six years on the systems behind Google’s ad deals and now runs Variadic Group (https://variadicgroup.com). The site holds his work, his writing, his résumé and his projects; his now page says what he is looking for next.
 
 ## About him
 
