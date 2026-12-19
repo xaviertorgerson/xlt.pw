@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Work · Xavier Torgerson</title>
-<meta name="description" content="Case studies from Xavier Torgerson: Google’s ad-deal reporting, Heirloom, an agent-driven delivery system, two Chrome extensions and patent search.">
+<meta name="description" content="Work by Xavier Torgerson: the analytics behind Google’s ad deals, Heirloom, shipping with AI agents, two Chrome extensions and patent search.">
 <link rel="canonical" href="https://xlt.pw/work/">
 <meta name="author" content="Xavier Torgerson">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Xavier Torgerson">
 <meta property="og:url" content="https://xlt.pw/work/">
 <meta property="og:title" content="Work · Xavier Torgerson">
-<meta property="og:description" content="Case studies from Xavier Torgerson: Google’s ad-deal reporting, Heirloom, an agent-driven delivery system, two Chrome extensions and patent search.">
+<meta property="og:description" content="Work by Xavier Torgerson: the analytics behind Google’s ad deals, Heirloom, shipping with AI agents, two Chrome extensions and patent search.">
 <meta property="og:image" content="https://xlt.pw/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,74 +24,82 @@
 <body>
 <header class="top">
   <a href="/">Xavier Torgerson</a>
-  <nav aria-label="Site"><a href="/work/" aria-current="page">Work</a><a href="/writing/">Writing</a><a href="/projects/">Projects</a><a href="/about/">About</a></nav>
+  <nav aria-label="Site"><a href="/work/" aria-current="page">Work</a><a href="/projects/">Projects</a><a href="/writing/">Writing</a><a href="/about/">About</a></nav>
 </header>
 <main class="page">
   <h1>Work</h1>
-  <p class="lead">Five pieces of work, each with the problem, what I did, what happened and what I took from it. The <a href="/resume/">résumé</a> has the short version.</p>
+  <p class="lead">Some of what I’ve built, with the details. The <a href="/resume/">résumé</a> has the short version.</p>
 
-  <article class="case" id="google">
+  <section class="case" id="google">
+    <svg viewBox="0 0 160 90" aria-hidden="true"><rect x="14" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="44" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="44" y="29" width="11" height="11" rx="2" opacity="1"/><rect x="44" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="44" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="59" y="14" width="11" height="11" rx="2" opacity="0.3"/><rect class="hot" x="59" y="29" width="11" height="11" rx="2" opacity="0.75"/><rect class="hot" x="59" y="44" width="11" height="11" rx="2" opacity="0.3"/><rect x="59" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="74" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="74" y="29" width="11" height="11" rx="2" opacity="0.5"/><rect x="74" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="74" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="89" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="89" y="29" width="11" height="11" rx="2" opacity="0.35"/><rect x="89" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="89" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><path d="M10 78 H150" stroke="currentColor" stroke-width="1"/><path d="M10 8 V78" stroke="currentColor" stroke-width="1"/></svg>
     <h2>Any slice of $10B in five seconds</h2>
-    <p class="meta">Google · Senior Software Engineer, Ads go-to-market · 2020–2026</p>
-    <h3>The problem</h3>
-    <p>Google’s largest advertisers commit their spend through yearly ad deals worth more than $10 billion in total. The sellers who manage those deals need to see where each one stands, cut by any dimension, in close to real time.</p>
-    <h3>What I did</h3>
-    <p>I architected the OLAP analytics layer behind that reporting, and built both the data pipeline and the Angular widgets on top of it. Sellers could slice every deal on any dimension within a five-second service-level objective, over millions of rows of spend.</p>
-    <p>I contributed to the contracting and configuration system that replaced bespoke yearly contracts for Google’s top 500 advertisers with reusable incentive building blocks. I owned how that configuration flowed into reporting and attribution. Through several team changes I was the go-to person for the upstream attribution and awarding pipelines, debugging correctness end to end and writing down what had lived only in people’s heads.</p>
-    <p>I also set the org’s frontend architecture, wrote its guides and presented them at design reviews; three sibling teams adopted it. Each week I ran the sync with sales, finance and three engineering teams, and carried our architecture and product decisions up to VP sign-off on a multi-quarter roadmap.</p>
-    <h3>What happened</h3>
-    <p>I was promoted to senior engineer in 2025.</p>
-    <h3>What I took from it</h3>
-    <p>Fast only matters when the number is right. Most of the hard work sat upstream, in attribution, because a dashboard is only as good as the data under it.</p>
-  </article>
+    <span class="meta">Google · Senior Software Engineer, Ads go-to-market · 2020–2026</span>
+    <p>Google’s biggest advertisers commit their spend through yearly deals, more than $10 billion a year of it. The sellers managing those deals wanted to see where each one stood, cut any way they liked, close to real time.</p>
+    <p>I architected the OLAP layer behind that reporting and built the pipeline and the Angular widgets on top of it. Any deal, any dimension, millions of rows, inside a five-second SLO. The sales team had it open every day.</p>
+    <p>I also worked on the contracting system that replaced bespoke yearly contracts for the top 500 advertisers with reusable incentive building blocks, and I owned how that configuration made it into reporting and attribution. Through a few team changes I was the one people asked about the attribution and awarding pipelines, so I wrote down what had only lived in people’s heads.</p>
+    <p>Outside the data, I set the org’s frontend architecture, which three sibling teams picked up, and ran the weekly syncs with sales, finance and the other engineering teams that took our roadmap to VP sign-off.</p>
+  </section>
 
-  <article class="case" id="heirloom">
+  <section class="case" id="heirloom">
+    <svg viewBox="0 0 160 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="22" width="52" height="38" rx="3" transform="rotate(-6 38 41)"/>
+  <path d="M20 36 H52 M20 44 H48 M20 52 H40" transform="rotate(-6 38 41)"/>
+  <path d="M74 45 H92 M86 39 L92 45 L86 51"/>
+  <path d="M102 26 Q118 20 128 28 V70 Q118 62 102 68 Z"/><path d="M154 26 Q138 20 128 28 V70 Q138 62 154 68 Z"/>
+  <path class="hot" d="M108 36 H122 M108 42 H120" stroke-width="2"/><rect class="hot" x="134" y="34" width="14" height="12" rx="1.5" stroke-width="1"/>
+</svg>
     <h2>From a recipe card to a printed book</h2>
-    <p class="meta">Heirloom · Variadic Group · <span class="status launched">Launched</span> November 1, 2026 · <a href="https://heirloom.press">heirloom.press</a></p>
-    <h3>The problem</h3>
-    <p>A family’s cooking lives on index cards, in phones and in people’s heads. The cookbook everyone means to make rarely gets made, and the cards get lost.</p>
-    <h3>What I built</h3>
-    <p>Heirloom lets a family photograph their cards or type them in, and invite relatives to add their own. It lays out every page, with each card printed beside its recipe, and nothing prints until you have approved every page. Lulu prints and ships the hardcover in the US. Making the book is free; printing takes a $29 pass per book, and each hardcover is $49 with shipping.</p>
-    <p>Under it: an Angular front end, a NestJS and tRPC API, Postgres with background jobs that render the pages and the print files, Stripe for payment and the Lulu print API for fulfilment. Prices are cost-plus, so every book covers its printing and postage.</p>
-    <h3>What I took from it</h3>
-    <p>When the output is physical, a bug is a misprinted book in someone’s mailbox. So the checks moved onto the print file itself: before an order goes to the printer, automated checks look at exactly what will be printed.</p>
-  </article>
+    <span class="meta">Heirloom · Variadic Group · launched November 1, 2026 · <a href="https://heirloom.press">heirloom.press</a></span>
+    <p>Most families have a box of recipe cards somewhere, and the cookbook everyone means to make never gets made.</p>
+    <p>With Heirloom you photograph the cards or type them in, invite relatives to add theirs, and it lays out every page with the card printed next to its recipe. Nothing prints until you’ve approved every page. Lulu prints and ships the hardcover. Making the book is free; printing is a $29 pass per book and $49 per hardcover, shipping included.</p>
+    <p>It’s Angular on the front, NestJS and tRPC behind it, Postgres with background jobs that render the pages and the print files, Stripe for payment and Lulu’s print API for fulfillment. Prices are cost-plus, so every book covers its own printing and postage.</p>
+    <p>A bug here is a misprinted book in someone’s mailbox, so the checks run on the print file itself, before an order goes to the printer.</p>
+  </section>
 
-  <article class="case" id="factory">
-    <h2>One engineer, a team of agents, and the checks that keep them honest</h2>
-    <p class="meta">stagecraft · Variadic Group · in use since 2026 · private</p>
-    <h3>The problem</h3>
-    <p>AI agents write code quickly. Checking that it is right is now the slow part, and it is easy to feel faster than you are: in METR’s 2025 study, experienced developers using AI took longer while believing they were quicker. I wanted to run several products on my own without trusting that feeling.</p>
-    <h3>What I built</h3>
-    <p>stagecraft is the template and delivery system I built for Variadic’s products; Heirloom and the company site run on it today. Each product’s plan lives in its repository as short specs and tasks. A lead session hands tasks to worker agents in parallel worktrees, and a reviewer agent gives every pull request a first pass. Every change lands by pull request through required checks: tests, a secret scan and a risk gate. A trust profile decides which changes a person must approve, auto-merge lands the rest, and a release train deploys. Each product takes the template’s improvements in a weekly sync, and lessons learned in one product go back up by label.</p>
-    <p>Two habits matter more than the machinery. Work starts from a short document written before any code, with the customer’s page first, an appetite instead of an estimate and the alternatives written down. And a plan counts as ready only when a fresh agent, given nothing but the files, can say what to build.</p>
-    <h3>What happened</h3>
-    <p>Heirloom and the Variadic Group site are built and run this way, by one engineer.</p>
-    <h3>What I took from it</h3>
-    <p>The job moves from writing code to writing the specs and the checks. A rule that matters becomes a hook, a test or a gate; prose only explains why.</p>
-  </article>
+  <section class="case" id="factory">
+    <svg viewBox="0 0 160 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 46 H152"/>
+  <path d="M28 46 C40 46 40 20 52 20 H78 C90 20 90 46 102 46"/>
+  <path d="M46 46 C58 46 58 72 70 72 H104 C116 72 116 46 128 46"/>
+  <circle cx="62" cy="20" r="3.2" fill="var(--paper)"/><circle cx="84" cy="72" r="3.2" fill="var(--paper)"/>
+  <circle cx="28" cy="46" r="3.2" fill="var(--paper)"/><circle cx="46" cy="46" r="3.2" fill="var(--paper)"/>
+  <circle class="hot" cx="102" cy="46" r="4.2"/><circle class="hot" cx="128" cy="46" r="4.2"/>
+  <path class="hot" d="M98 34 l3 3 l6 -6 M124 34 l3 3 l6 -6" fill="none" stroke-width="1.8"/>
+</svg>
+    <h2>Shipping with a team of agents</h2>
+    <span class="meta">stagecraft · Variadic Group · 2026 · private</span>
+    <p>Agents write code fast. Checking it is the slow part, and it’s easy to feel faster than you are. METR’s 2025 study found experienced developers using AI took longer while believing they were quicker.</p>
+    <p>stagecraft is the template and delivery system I built for Variadic’s products; Heirloom and the company site run on it today. Each product keeps its plan in the repo as short specs and tasks. A lead session hands tasks to worker agents in parallel worktrees, a reviewer agent takes the first pass on every pull request, and nothing merges without passing the checks: tests, a secret scan and a risk gate. A trust profile decides which changes need me. Auto-merge lands the rest, and a release train deploys.</p>
+    <p>Two habits matter more than the machinery. Write the short doc before any code. And a plan only counts as ready when a fresh agent with nothing but the files can tell you what to build.</p>
+  </section>
 
-  <article class="case" id="extensions">
+  <section class="case" id="extensions">
+    <svg viewBox="0 0 160 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="14" y="14" width="132" height="64" rx="5"/><path d="M14 28 H146"/><circle cx="23" cy="21" r="2"/><circle cx="31" cy="21" r="2"/>
+  <rect x="26" y="38" width="22" height="14" rx="2"/><rect x="54" y="38" width="22" height="14" rx="2"/><rect class="hot" x="82" y="38" width="22" height="14" rx="2" opacity=".8"/>
+  <rect x="110" y="38" width="22" height="14" rx="2"/><rect x="26" y="58" width="22" height="14" rx="2"/><rect x="54" y="58" width="22" height="14" rx="2"/>
+</svg>
     <h2>Two Chrome extensions that send nothing home</h2>
-    <p class="meta">New Tab and Focus Player · Variadic Group · <span class="status launched">Launched</span> November 2026 · <a href="https://variadicgroup.com/#portfolio">variadicgroup.com</a></p>
-    <p><strong>New Tab</strong> makes your bookmarks your new tab page: tiles you drag, short names you type to get anywhere, and the sky and forecast where you are. <strong>Focus Player</strong> is theater mode for any website: one key fills the window with the video, with speed control, pop-out and skip-to-live, and the pop-ups kept away.</p>
-    <p>Neither sends anything to us. Both are open source (<a href="https://github.com/variadic-group/newtab">New Tab</a>, <a href="https://github.com/variadic-group/focus-player">Focus Player</a>) with short demos on YouTube.</p>
-    <h3>What I took from it</h3>
-    <p>Small tools are where the craft shows: the keyboard path, the edge case and privacy by design rather than by policy.</p>
-  </article>
+    <span class="meta">New Tab and Focus Player · Variadic Group · launched November 2026 · <a href="https://variadicgroup.com">variadicgroup.com</a></span>
+    <p>New Tab turns your bookmarks into your new tab page: tiles you drag around, short names you type to jump anywhere, and the sky and forecast where you are. Focus Player is theater mode for any site. One key fills the window with the video, with speed control, pop-out and skip-to-live.</p>
+    <p>Neither one sends anything anywhere. Both are open source (<a href="https://github.com/variadic-group/newtab">New Tab</a>, <a href="https://github.com/variadic-group/focus-player">Focus Player</a>), with short demos on <a href="https://www.youtube.com/@variadic-group">YouTube</a>.</p>
+  </section>
 
-  <article class="case" id="patent-search">
+  <section class="case" id="patent-search">
+    <svg viewBox="0 0 160 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+  <path d="M14 20 H92 M14 30 H84 M14 40 H96 M14 50 H70 M14 60 H88 M14 70 H78"/>
+  <path class="hot" d="M14 40 H96" stroke-width="2.4"/>
+  <circle cx="118" cy="42" r="18"/><path d="M131 55 L146 70" stroke-width="3"/>
+</svg>
     <h2>Semantic search over every US patent</h2>
-    <p class="meta">Personal project · 2025 · private</p>
-    <p>I loaded and vectorized the full public US patent corpus into Postgres with pgvector, and built fuzzy semantic search with LLM-backed query rewriting. An eval harness benchmarks retrieval against keyword baselines.</p>
-    <h3>What I took from it</h3>
-    <p>Build the evals first. Without a baseline you cannot tell whether the embeddings are helping or just sounding clever.</p>
-  </article>
+    <span class="meta">Personal project · 2025 · private</span>
+    <p>I loaded the full public US patent corpus into Postgres with pgvector and built fuzzy semantic search on top, with an LLM rewriting the queries. An eval harness scores it against plain keyword search. Without a baseline you can’t tell whether the embeddings help.</p>
+  </section>
 
   <section class="case" id="earlier">
     <h2>Earlier</h2>
-    <p><strong>UPMC Enterprises, 2018–2020.</strong> I indexed millions of clinical documents into Elasticsearch through an NLP annotation pipeline. I also built the query builder and cohort-scoping backend that let clinicians search within any group of patients.</p>
-    <p><strong>ZOLL LifeVest, 2016–2017.</strong> As a co-op on a wearable defibrillator, I moved its telemetry to a real-time IoT pipeline on AWS over MQTT, built a dashboard of device performance, and moved the team from SVN to Git.</p>
+    <p><strong>UPMC Enterprises, 2018–2020.</strong> UPMC’s incubator. I indexed millions of clinical documents into Elasticsearch through an NLP annotation pipeline, and built the query builder and cohort-scoping backend that let clinicians search inside any group of patients.</p>
+    <p><strong>ZOLL LifeVest, 2016–2017.</strong> A co-op on the LifeVest, a wearable defibrillator. I moved its telemetry to a real-time IoT pipeline on AWS over MQTT, built a dashboard of device performance, and moved the team from SVN to Git.</p>
   </section>
 </main>
 <footer class="foot">

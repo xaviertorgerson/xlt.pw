@@ -37,3 +37,13 @@ xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the comp
 - **`/now/` carries its date** and is updated at least monthly. `/resume/` and its PDF change together: edit
   `resume/index.html`, then print it to `resume/xavier-torgerson-resume.pdf` (Chrome, Letter, no headers; one page).
 - The résumé, `/work/`, LinkedIn and `/about/` state the same titles and dates.
+
+## Voice
+
+- Write the way Xavier talks: plain, short, first person, a little dry. His own words from his first site are the
+  model: "Engineer at heart", "even when that means power tools instead of code".
+- Facts over adjectives. Say what a thing is and stop. No moral at the end of a story and no "what I learned" headings.
+- Leave out the patterns that read as machine-written: lists of three, "not X but Y", slogans, "-ing" tails that add
+  significance ("…showcasing his commitment"), "serves as", em dashes, and the same structure on every section.
+- Uneven is fine. Each page takes the shape its content needs: work gets drawings and stories, projects get an index
+  with status dots, writing gets a dated log.
