@@ -41,8 +41,8 @@ xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the comp
   built by the résumé builder (kept outside this repo, because its private copy carries a phone number) to the look in
   `DESIGN.md`; its public engineering copy is `resume/xavier-torgerson-resume.pdf`, and `resume/index.html` carries the
   same words.
-- The résumé, `/work/`, LinkedIn and `/about/` state the same titles and dates. Variadic Group: Software Engineer,
-  Apr 2026 to now, never "founder". Google: LinkedIn lists the two real roles (Software Engineer Mar 2020 to Mar 2025,
+- The résumé, `/work/`, LinkedIn and `/about/` state the same titles and dates. Variadic Group: Founder & Chief Engineer,
+  Apr 2026 to now (Xavier, 2026-12-19). Google: LinkedIn lists the two real roles (Software Engineer Mar 2020 to Mar 2025,
   Senior Software Engineer Mar 2025 to Apr 2026); the résumé shows the final title over the whole Google stay, and
   never claims Senior before 2025 anywhere else.
 
