@@ -29,7 +29,9 @@ launched end to end. He is looking for his next team.
   No adjectives about himself, no "passionate", no "proven", no counts that are not on the résumé.
 - A case study runs in story order without headings for it: what the people using it needed, what he built, what was
   at stake, what happened. The stake is one plain sentence.
-- Variadic Group is where he makes his own products. Never "founder"; he "makes his own products" there.
+- Variadic Group is the studio he started: he is its founder and chief engineer, which with one person means
+  everything from product to UI. Titles say "Founder & Chief Engineer"; the cheeky "lead prompter" goes on LinkedIn
+  and /about/ only, never the résumé.
 - One button, "Email me", to hello@variadicgroup.com. The smaller step is the résumé.
 - The voice rules in `CLAUDE.md` win over anything here.
 
