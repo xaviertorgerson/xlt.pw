@@ -53,3 +53,65 @@ article pre { overflow-x: auto; background: color-mix(in srgb, var(--ink) 6%, tr
 
 .foot { margin-top: 5rem; padding: 1.5rem 0 3rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: 0.95rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
 .foot nav { display: flex; gap: 1.25rem; }
+
+/* Status chips: the same three words as variadicgroup.com (Launched, Staging, Incubating). */
+.status { display: inline-block; font-family: var(--display); font-size: 0.8rem; font-weight: 550; letter-spacing: 0.01em; padding: 0.05rem 0.5rem; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); vertical-align: 0.15em; margin-left: 0.4rem; }
+.status.launched { border-color: var(--accent); color: var(--accent); }
+.status.staging { border-style: solid; }
+.status.incubating { border-style: dashed; }
+.list .name { font-family: var(--display); font-weight: 550; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); }
+.lead { font-size: 1.05rem; color: var(--ink-2); }
+.note { color: var(--ink-2); font-size: 1rem; }
+
+/* Pages with a heading and prose (now, about, work, projects). */
+.page h1 { font-size: clamp(2.2rem, 7vw, 3.25rem); font-weight: 650; margin: 4rem 0 0.75rem; }
+.page h2 { margin-top: 3rem; }
+.page h3 { font-size: 1.35rem; margin: 2rem 0 0.5rem; letter-spacing: -0.015em; }
+.case { margin-top: 3.5rem; padding-top: 0.5rem; }
+.case h2 { color: var(--ink); font-size: 1.6rem; border: 0; padding: 0; margin: 0 0 0.35rem; letter-spacing: -0.02em; }
+.case .meta { color: var(--ink-2); font-size: 1rem; margin: 0 0 1rem; }
+.case h3 { font-size: 1.05rem; color: var(--ink-2); margin: 1.5rem 0 0.25rem; letter-spacing: 0; }
+.contact-line { font-family: var(--display); font-size: 1.05rem; }
+
+/* Résumé: readable on screen, one page on paper. */
+.cv-head h1 { font-size: clamp(2.4rem, 8vw, 3.5rem); font-weight: 650; margin: 4rem 0 0.5rem; }
+.cv-role { font-family: var(--display); font-size: 1.2rem; margin: 0 0 0.5rem; }
+.cv-contact, .cv-pdf { color: var(--ink-2); font-size: 0.95rem; margin: 0.25rem 0; }
+.cv-sec { margin-top: 2.25rem; }
+.cv-sec h2 { margin-bottom: 0.75rem; }
+.cv-sec p, .cv-sec li { font-size: 1.02rem; }
+.cv-sec ul { margin: 0.25rem 0 0; padding-left: 1.1rem; }
+.cv-sec li { margin: 0.25rem 0; }
+.cv-job { margin-bottom: 1.25rem; }
+.cv-line { margin: 0; font-family: var(--display); font-size: 1.08rem; }
+.cv-when { display: block; color: var(--ink-2); font-size: 0.95rem; }
+.cv-skills dl { margin: 0; display: grid; gap: 0.4rem; }
+.cv-skills dl div { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; }
+.cv-skills dt { font-family: var(--display); font-weight: 550; }
+.cv-skills dd { margin: 0; font-size: 1.02rem; }
+@media (max-width: 34rem) { .cv-skills dl div { grid-template-columns: 1fr; gap: 0; } }
+
+@media print {
+  @page { size: letter; margin: 0.45in 0.55in; }
+  :root { --bg: #fff; --ink: #111; --ink-2: #444; --rule: #ccc; --accent: #111; color-scheme: light; }
+  body { font: 9.4pt/1.32 "Inter", "Helvetica Neue", Arial, sans-serif; background: #fff; }
+  .top, .foot, .screen-only { display: none !important; }
+  main { width: auto; }
+  a { color: inherit; text-decoration: none; }
+  .cv-head h1 { font-size: 21pt; margin: 0 0 2pt; }
+  .cv-role { font-size: 10.5pt; margin: 0 0 2pt; }
+  .cv-contact { font-size: 8.8pt; margin: 0; }
+  .cv-sec { margin-top: 5pt; }
+  .cv-sec h2 { font-size: 9pt; text-transform: uppercase; letter-spacing: 0.06em; color: #111; padding-bottom: 1.5pt; margin: 0 0 3pt; }
+  .cv-sec p, .cv-sec li, .cv-skills dd { font-size: 9.2pt; }
+  .cv-sec ul { padding-left: 11pt; margin: 1pt 0 0; }
+  .cv-sec li { margin: 1.2pt 0; }
+  .cv-job { margin-bottom: 5pt; break-inside: avoid; }
+  .cv-line { font-size: 9.8pt; display: flex; justify-content: space-between; gap: 8pt; }
+  .cv-when { display: inline; font-size: 8.8pt; white-space: nowrap; }
+  .cv-skills dl { gap: 1.5pt; }
+  .cv-skills dl div { grid-template-columns: 1.15in 1fr; gap: 6pt; }
+  .cv-skills dt { font-size: 9pt; }
+}
+.list span a.name { font-family: var(--display); font-weight: 550; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+.list span a.name:hover { color: var(--accent); }

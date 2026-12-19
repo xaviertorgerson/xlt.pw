@@ -1,9 +1,21 @@
 # Xavier Torgerson
 
-> The personal site of Xavier Torgerson, who makes software and runs Variadic Group (https://variadicgroup.com). It holds his writing and a handful of projects, each a single page.
+> The personal site of Xavier Torgerson, a product engineer in San Francisco: backend, data and AI. He spent six years at Google on the ads go-to-market team and now runs Variadic Group (https://variadicgroup.com). The site holds his work, his writing, his résumé and his projects. Right now he is looking for his next team.
+
+## About him
+
+- [About](https://xlt.pw/about/): his story, from the University of Pittsburgh through medical devices, clinical search and Google to Variadic Group.
+- [Now](https://xlt.pw/now/): what he is focused on now, including the roles he is looking for.
+- [Résumé](https://xlt.pw/resume/): his experience and skills on one page, with a PDF.
+- Contact: hello@variadicgroup.com · https://www.linkedin.com/in/xaviertorgerson · https://github.com/xaviertorgerson
+
+## Work
+
+- [Work](https://xlt.pw/work/): five case studies: Google's ad-deal reporting layer, Heirloom, an agent-driven delivery system (stagecraft), two Chrome extensions and semantic patent search.
 
 ## Projects
 
+- [Projects](https://xlt.pw/projects/): everything he is making, each marked launched, staging or incubating. Variadic Group's products and their status are listed first on https://variadicgroup.com.
 - [Downtown 101](https://xlt.pw/downtown-101/): 101 places to eat in downtown Manhattan, as a checklist. The full list is in the page as plain HTML. Source: https://github.com/xaviertorgerson/downtown-101
 - [Cold Sky](https://xlt.pw/cold-sky/): a research project on data centers in orbit: radiator physics, heat budget, fleet economics against ground data centers, benchmarks and a proof plan. Text and tables are plain HTML. Source: https://github.com/xaviertorgerson/cold-sky
 - [Murmuration](https://xlt.pw/murmuration/): a flock of starlings simulated in the browser. Source: https://github.com/xaviertorgerson/murmuration
@@ -17,4 +29,5 @@
 ## Elsewhere
 
 - [Variadic Group](https://variadicgroup.com/): the company.
+- [LinkedIn](https://www.linkedin.com/in/xaviertorgerson)
 - [GitHub](https://github.com/xaviertorgerson)

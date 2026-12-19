@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work · Xavier Torgerson</title>
+<meta name="description" content="Case studies from Xavier Torgerson: Google’s ad-deal reporting, Heirloom, an agent-driven delivery system, two Chrome extensions and patent search.">
+<link rel="canonical" href="https://xlt.pw/work/">
+<meta name="author" content="Xavier Torgerson">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xavier Torgerson">
+<meta property="og:url" content="https://xlt.pw/work/">
+<meta property="og:title" content="Work · Xavier Torgerson">
+<meta property="og:description" content="Case studies from Xavier Torgerson: Google’s ad-deal reporting, Heirloom, an agent-driven delivery system, two Chrome extensions and patent search.">
+<meta property="og:image" content="https://xlt.pw/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="alternate" type="application/atom+xml" title="Xavier Torgerson" href="/feed.xml">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="top">
+  <a href="/">Xavier Torgerson</a>
+  <nav aria-label="Site"><a href="/work/" aria-current="page">Work</a><a href="/writing/">Writing</a><a href="/projects/">Projects</a><a href="/about/">About</a></nav>
+</header>
+<main class="page">
+  <h1>Work</h1>
+  <p class="lead">Five pieces of work, each with the problem, what I did, what happened and what I took from it. The <a href="/resume/">résumé</a> has the short version.</p>
+
+  <article class="case" id="google">
+    <h2>Any slice of $10B in five seconds</h2>
+    <p class="meta">Google · Senior Software Engineer, Ads go-to-market · 2020–2026</p>
+    <h3>The problem</h3>
+    <p>Google’s largest advertisers commit their spend through yearly ad deals worth more than $10 billion in total. The sellers who manage those deals need to see where each one stands, cut by any dimension, in close to real time.</p>
+    <h3>What I did</h3>
+    <p>I architected the OLAP analytics layer behind that reporting, and built both the data pipeline and the Angular widgets on top of it. Sellers could slice every deal on any dimension within a five-second service-level objective, over millions of rows of spend.</p>
+    <p>I contributed to the contracting and configuration system that replaced bespoke yearly contracts for Google’s top 500 advertisers with reusable incentive building blocks. I owned how that configuration flowed into reporting and attribution. Through several team changes I was the go-to person for the upstream attribution and awarding pipelines, debugging correctness end to end and writing down what had lived only in people’s heads.</p>
+    <p>I also set the org’s frontend architecture, wrote its guides and presented them at design reviews; three sibling teams adopted it. Each week I ran the sync with sales, finance and three engineering teams, and carried our architecture and product decisions up to VP sign-off on a multi-quarter roadmap.</p>
+    <h3>What happened</h3>
+    <p>I was promoted to senior engineer in 2025.</p>
+    <h3>What I took from it</h3>
+    <p>Fast only matters when the number is right. Most of the hard work sat upstream, in attribution, because a dashboard is only as good as the data under it.</p>
+  </article>
+
+  <article class="case" id="heirloom">
+    <h2>From a recipe card to a printed book</h2>
+    <p class="meta">Heirloom · Variadic Group · <span class="status launched">Launched</span> November 1, 2026 · <a href="https://heirloom.press">heirloom.press</a></p>
+    <h3>The problem</h3>
+    <p>A family’s cooking lives on index cards, in phones and in people’s heads. The cookbook everyone means to make rarely gets made, and the cards get lost.</p>
+    <h3>What I built</h3>
+    <p>Heirloom lets a family photograph their cards or type them in, and invite relatives to add their own. It lays out every page, with each card printed beside its recipe, and nothing prints until you have approved every page. Lulu prints and ships the hardcover in the US. Making the book is free; printing takes a $29 pass per book, and each hardcover is $49 with shipping.</p>
+    <p>Under it: an Angular front end, a NestJS and tRPC API, Postgres with background jobs that render the pages and the print files, Stripe for payment and the Lulu print API for fulfilment. Prices are cost-plus, so every book covers its printing and postage.</p>
+    <h3>What I took from it</h3>
+    <p>When the output is physical, a bug is a misprinted book in someone’s mailbox. So the checks moved onto the print file itself: before an order goes to the printer, automated checks look at exactly what will be printed.</p>
+  </article>
+
+  <article class="case" id="factory">
+    <h2>One engineer, a team of agents, and the checks that keep them honest</h2>
+    <p class="meta">stagecraft · Variadic Group · in use since 2026 · private</p>
+    <h3>The problem</h3>
+    <p>AI agents write code quickly. Checking that it is right is now the slow part, and it is easy to feel faster than you are: in METR’s 2025 study, experienced developers using AI took longer while believing they were quicker. I wanted to run several products on my own without trusting that feeling.</p>
+    <h3>What I built</h3>
+    <p>stagecraft is the template every Variadic product starts from, and the system that keeps them moving. Each product’s plan lives in its repository as short specs and tasks. A lead session hands tasks to worker agents in parallel worktrees, and a reviewer agent gives every pull request a first pass. Every change lands by pull request through required checks: tests, a secret scan and a risk gate. A trust profile decides which changes a person must approve, auto-merge lands the rest, and a release train deploys. Each product takes the template’s improvements in a weekly sync, and lessons learned in one product go back up by label.</p>
+    <p>Two habits matter more than the machinery. Work starts from a short document written before any code, with the customer’s page first, an appetite instead of an estimate and the alternatives written down. And a plan counts as ready only when a fresh agent, given nothing but the files, can say what to build.</p>
+    <h3>What happened</h3>
+    <p>Heirloom and the Variadic Group site are built and run this way, by one engineer.</p>
+    <h3>What I took from it</h3>
+    <p>The job moves from writing code to writing the specs and the checks. A rule that matters becomes a hook, a test or a gate; prose only explains why.</p>
+  </article>
+
+  <article class="case" id="extensions">
+    <h2>Two Chrome extensions that send nothing home</h2>
+    <p class="meta">New Tab and Focus Player · Variadic Group · <span class="status launched">Launched</span> November 2026 · <a href="https://variadicgroup.com/#portfolio">variadicgroup.com</a></p>
+    <p><strong>New Tab</strong> makes your bookmarks your new tab page: tiles you drag, short names you type to get anywhere, and the sky and forecast where you are. <strong>Focus Player</strong> is theater mode for any website: one key fills the window with the video, with speed control, pop-out and skip-to-live, and the pop-ups kept away.</p>
+    <p>Neither sends anything to us. Both are open source (<a href="https://github.com/variadic-group/newtab">New Tab</a>, <a href="https://github.com/variadic-group/focus-player">Focus Player</a>) with short demos on YouTube.</p>
+    <h3>What I took from it</h3>
+    <p>Small tools are where the craft shows: the keyboard path, the edge case and privacy by design rather than by policy.</p>
+  </article>
+
+  <article class="case" id="patent-search">
+    <h2>Semantic search over every US patent</h2>
+    <p class="meta">Personal project · 2025 · private</p>
+    <p>I loaded and vectorized the full public US patent corpus into Postgres with pgvector, and built fuzzy semantic search with LLM-backed query rewriting. An eval harness benchmarks retrieval against keyword baselines.</p>
+    <h3>What I took from it</h3>
+    <p>Build the evals first. Without a baseline you cannot tell whether the embeddings are helping or just sounding clever.</p>
+  </article>
+
+  <section class="case" id="earlier">
+    <h2>Earlier</h2>
+    <p><strong>UPMC Enterprises, 2018–2020.</strong> I indexed millions of clinical documents into Elasticsearch through an NLP annotation pipeline. I also built the query builder and cohort-scoping backend that let clinicians search within any group of patients.</p>
+    <p><strong>ZOLL LifeVest, 2016–2017.</strong> As a co-op on a wearable defibrillator, I moved its telemetry to a real-time IoT pipeline on AWS over MQTT, built a dashboard of device performance, and moved the team from SVN to Git.</p>
+  </section>
+</main>
+<footer class="foot">
+  <span>Xavier Torgerson · <a href="/resume/">Résumé</a> · <a href="/now/">Now</a></span>
+  <nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/xaviertorgerson">LinkedIn</a><a href="https://github.com/xaviertorgerson">GitHub</a><a href="https://variadicgroup.com">Variadic Group</a><a href="/feed.xml">Feed</a></nav>
+</footer>
+</body>
+</html>

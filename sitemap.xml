@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://xlt.pw/</loc></url>
+  <url><loc>https://xlt.pw/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://xlt.pw/work/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://xlt.pw/resume/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://xlt.pw/projects/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://xlt.pw/now/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://xlt.pw/about/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://xlt.pw/writing/</loc></url>
   <url><loc>https://xlt.pw/murmuration/</loc></url>
   <url><loc>https://xlt.pw/shadowlite/</loc></url>

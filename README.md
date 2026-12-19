@@ -11,6 +11,12 @@ where it is developed and where it describes itself: what it is, why it exists, 
 how to publish it. New projects get a folder and a line in the Projects list on the home page, and
 nothing in this README.
 
+## Pages
+
+`/work/` (case studies), `/projects/` (every project and its status), `/now/` (dated), `/about/` and `/resume/` (with
+`resume/xavier-torgerson-resume.pdf`, printed from the page). What belongs here and what belongs on variadicgroup.com
+is in `CLAUDE.md`.
+
 ## Being found
 
 `robots.txt` allows everything and names `sitemap.xml`. `sitemap.xml` lists every page; `llms.txt` is
