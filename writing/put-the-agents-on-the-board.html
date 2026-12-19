@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put the agents on the board · Xavier Torgerson</title>
+<meta name="description" content="Run AI agents the way a software team already runs: tickets, branches, reviews and checks, with GitHub as the place you watch it all.">
+<link rel="canonical" href="https://xlt.pw/writing/put-the-agents-on-the-board.html">
+<meta name="author" content="Xavier Torgerson">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Xavier Torgerson">
+<meta property="og:url" content="https://xlt.pw/writing/put-the-agents-on-the-board.html">
+<meta property="og:title" content="Put the agents on the board">
+<meta property="og:description" content="Run AI agents the way a software team already runs: tickets, branches, reviews and checks, with GitHub as the place you watch it all.">
+<meta property="og:image" content="https://xlt.pw/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="alternate" type="application/atom+xml" title="Xavier Torgerson" href="/feed.xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<header class="top">
+  <a href="/">Xavier Torgerson</a>
+  <nav aria-label="Site"><a href="/work/">Work</a><a href="/projects/">Projects</a><a href="/writing/">Writing</a><a href="/about/">About</a></nav>
+</header>
+<main>
+  <article>
+    <h1>Put the agents on the board</h1>
+    <p class="meta"><time datetime="2026-12-18">2026-12-18</time></p>
+    <p>In March I wrote down an idea I kept coming back to.</p>
+    <p>Most agent tools still work like a chat. You prompt, you wait for the job to finish, you prompt again. That’s fine for one task. It gets messy when you want a lot of them running at once, and you can’t see much of what’s going on.</p>
+    <p>So run agents the way a software team already runs. Make tickets and mark them active. An agent picks one up, works it with whatever skills and instructions the repo gives it, and moves it along: in progress, in testing, in review, fixed, verified. Code review kicks off on its own. Test suites run and leave screenshots and end-to-end results you can go look at. Anyone can jump in to add a requirement to the issue, link a blocking ticket, or attach a design and a definition of done.</p>
+    <p>Then GitHub is the observability layer, for the agents and for the people, with the same project management everyone already knows. Everything gets logged into the history. Work splits across branches following the feature tree and its dependencies. You watch where the ship is going and grab the wheel when something comes up.</p>
+    <p>The agents can be better at this than we are, since they follow every rule of every process, every time. People can still gate on themselves. I’m designing for the day that feels silly.</p>
+    <p>Since then I built it for myself. It’s called stagecraft, and <a href="https://heirloom.press">Heirloom</a> runs on it. Specs and tasks live in the repo, worker agents take tasks in parallel worktrees, a reviewer agent goes first on every pull request, and nothing merges without passing tests, a secret scan and a risk gate. More in the <a href="/work/#factory">write-up</a>.</p>
+  </article>
+</main>
+<footer class="foot">
+  <span>Xavier Torgerson · <a href="/resume/">Résumé</a> · <a href="/now/">Now</a></span>
+  <nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/xaviertorgerson">LinkedIn</a><a href="https://github.com/xaviertorgerson">GitHub</a><a href="https://variadicgroup.com">Variadic Group</a><a href="/feed.xml">Feed</a></nav>
+</footer>
+</body>
+</html>

@@ -25,6 +25,7 @@
 ## Writing
 
 - [Writing](https://xlt.pw/writing/): posts, newest first. Feed: https://xlt.pw/feed.xml
+- [Put the agents on the board](https://xlt.pw/writing/put-the-agents-on-the-board.html): run AI agents the way a software team already runs, with GitHub as the place you watch it all.
 
 ## Elsewhere
 

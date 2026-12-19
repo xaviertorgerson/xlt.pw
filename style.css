@@ -57,6 +57,9 @@ section { margin-top: 4.5rem; }
   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
 .hero h1 { font-size: clamp(3rem, 9vw, 5.6rem); font-weight: 650; letter-spacing: -0.035em; line-height: 0.95; margin: 0 0 1.5rem; }
 .hero p { margin: 0 0 0.9rem; max-width: 33rem; font-size: 1.125rem; }
+.hero .links { font-family: var(--mono); font-size: 0.8rem; margin-top: 1.5rem; color: var(--ink-2); }
+.hero .links a { color: var(--ink-2); }
+.hero .links a:hover { color: var(--accent); }
 .hero p:first-of-type { font-size: 1.3rem; line-height: 1.45; letter-spacing: -0.01em; }
 .track { width: 100%; height: auto; color: var(--ink); }
 .track .tape { fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
