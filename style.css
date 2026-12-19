@@ -117,3 +117,4 @@ article pre { overflow-x: auto; background: color-mix(in srgb, var(--ink) 6%, tr
 .list span a.name { font-family: var(--display); font-weight: 550; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
 .list span a.name:hover { color: var(--accent); }
 .nw { white-space: nowrap; }
+.num { color: var(--accent); }
