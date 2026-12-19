@@ -57,3 +57,11 @@ xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the comp
   significance ("…showcasing his commitment"), "serves as", em dashes, and the same structure on every section.
 - Uneven is fine. Each page takes the shape its content needs: work gets drawings and stories, projects get an index
   with status dots, writing gets a dated log.
+- How he actually writes (profiled December 19, 2026 from his 2019 site and his own email): short paragraphs, often one
+  sentence; he often drops the "I" ("Been working on my own thing", "Got plenty of questions"); casual hedges ("kind
+  of", "pretty", "honestly", "just"), never corporate ones; one dry joke at his own expense at most, usually at the end.
+- Titles are names, the way his 2019 project cards were ("Micromouse", then "Self driving maze solving robot"). No
+  clever headlines, no "From X to Y", no "Any X in Y seconds".
+- More tells to cut: a colon followed by a list, semicolons in prose, tidy abstractions ("the systems behind…", "what
+  had only lived in people's heads"), poetic compression ("whose software decides…"), and every sentence the same
+  length. Read it out loud; if he wouldn't say it to an old teammate, make it plainer.
