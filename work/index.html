@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://xlt.pw/work/">
 <meta property="og:title" content="Work · Xavier Torgerson">
 <meta property="og:description" content="Work by Xavier Torgerson: the analytics behind Google’s ad deals, Heirloom, shipping with AI agents, two Chrome extensions and patent search.">
-<meta property="og:image" content="https://xlt.pw/og.png?v=2026-12-19b">
+<meta property="og:image" content="https://xlt.pw/og.png?v=2026-12-19c">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,7 +37,7 @@
     <h2>Ad deal reporting</h2>
     <span class="meta">Google · Senior Software Engineer, Ads go-to-market · 2020–2026</span>
     <p>Google’s biggest advertisers commit their spend through yearly deals, more than $10 billion a year of it. The sellers managing those deals wanted to see where each one stood, cut any way they liked, close to real time.</p>
-    <p>I designed the OLAP layer behind that reporting and built the pipeline and the Angular widgets on top of it. It had to pivot millions of rows on any dimension in under five seconds. The sales team had it open every day.</p>
+    <p>I architected the OLAP layer behind that reporting and built the pipeline and the Angular widgets on top of it. It had to pivot millions of rows on any dimension in under five seconds. The sales team had it open every day.</p>
     <p>I also worked on the contracting system that replaced bespoke yearly contracts for the top 500 advertisers with reusable incentive building blocks, and I owned how that configuration made it into reporting and attribution. Through a few team changes I was the one people asked about the attribution and awarding pipelines, so I wrote the docs.</p>
     <p>Outside the data, I set the org’s frontend architecture, which three sibling teams picked up, and ran the weekly syncs with sales, finance and the other engineering teams that took our roadmap to VP sign-off.</p>
   </section>
@@ -72,7 +72,7 @@
     <span class="meta">Variadic Group · 2026 · private</span>
     <p>Agents write code fast. Checking it is the slow part, and it’s easy to feel faster than you are. METR’s 2025 study found experienced developers using AI took longer while believing they were quicker.</p>
     <p>stagecraft is the template and delivery system I built for Variadic’s products. Heirloom and the company site run on it today. Each product keeps its plan in the repo as short specs and tasks. A lead session hands tasks to worker agents in parallel worktrees, a reviewer agent takes the first pass on every pull request, and nothing merges without passing the checks: tests, a secret scan and a risk gate. A trust profile decides which changes need me. Auto-merge lands the rest, and a release train deploys.</p>
-    <p>Honestly the habits matter more than the machinery. Write the short doc before any code. And don’t call a plan ready until a fresh agent with nothing but the files can tell you what to build.</p>
+    <p>Two habits matter more than the machinery. Write the short doc before any code. And a plan only counts as ready when a fresh agent with nothing but the files can tell you what to build.</p>
   </section>
 
   <section class="case" id="extensions">
@@ -104,7 +104,7 @@
     <p><strong>ZOLL LifeVest, 2016–2017.</strong> A co-op on the LifeVest, a wearable defibrillator. I moved its telemetry to a real-time IoT pipeline on AWS over MQTT, built a dashboard of device performance, and moved the team from SVN to Git.</p>
   </section>
   <aside class="cta" aria-label="Hiring">
-    <p>I’m looking for my next team. If you’re building something good, I’d love to hear about it.</p>
+    <p>I’m looking for my next team. If yours is hiring, I’d like to hear what you’re building.</p>
     <div class="actions"><a class="button" href="mailto:hello@variadicgroup.com">Email me</a><a href="/resume/xavier-torgerson-resume.pdf">Résumé (PDF)</a></div>
   </aside>
 </main>
