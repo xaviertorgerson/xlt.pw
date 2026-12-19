@@ -22,7 +22,8 @@ launched end to end. He is looking for his next team.
 
 ## Rules
 
-- Lead with who he is, in his own words. "Engineer at heart" is his line and opens the site.
+- Lead with who he is, in his own words: "Chaser of problems and builder of solutions" and "An engineer at heart who
+  loves building things, even if that means power tools over code." Both are from his first site and open this one.
 - The top of anything (the opening, a headline, the résumé header, a link preview) says only what the page does not
   say later. Google is told in the work and in Experience, never as "ex-Google" up top (Xavier, 2026-12-19: "I hate
   the over self promotion of ex Google… at the very least it's communicated later").
