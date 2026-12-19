@@ -48,8 +48,10 @@ xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the comp
 
 ## Voice
 
-- Write the way Xavier talks: plain, short, first person, a little dry. His own words from his first site are the
-  model: "Engineer at heart", "even when that means power tools instead of code".
+- Write the way Xavier talks: plain, short, first person, a little dry. His own words from his first site
+  (xaviertorgerson.com) are the model, and he wants them kept: "Chaser of problems and builder of solutions" and "An
+  engineer at heart who loves building things even if that means powertools over code." Those two open the site,
+  word for word (typos fixed), and the slogan rule below does not apply to them.
 - Facts over adjectives. Say what a thing is and stop. No moral at the end of a story and no "what I learned" headings.
 - Leave out the patterns that read as machine-written: lists of three, "not X but Y", slogans, "-ing" tails that add
   significance ("…showcasing his commitment"), "serves as", em dashes, and the same structure on every section.
