@@ -10,6 +10,9 @@ This repo is a hosting mechanism, not a place where projects are documented.
 - When adding a project, add its folder, one line in the Projects list in `index.html`, its address in
   `sitemap.xml` and one line in `llms.txt`. Do not add a section about it to this repo's `README.md`.
 - This README covers only the site itself: how it is served and how to add a post.
+- `DESIGN.md` holds the look as tokens (colors, type, spacing, components) and `style.css` is built on them; change
+  both together and run `npx @google/design.md lint DESIGN.md`. `STORY.md` holds what the pages mean: the reader is the
+  hero, Xavier is the guide. `_config.yml` keeps these notes out of the published site.
 - Every page can be found: a title that says what it is, a description, a canonical address, link-preview
   tags with an image (`og.png` when the page has none of its own), and a line in `sitemap.xml` and
   `llms.txt`. A page whose content is drawn by a script also carries that content as plain HTML.
@@ -34,8 +37,10 @@ xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the comp
 - **Single-operator tools** (Weather markets, Sidekick) appear on neither site.
 - **Private details stay off every page:** no phone number, personal email or home address. Public contact is
   hello@variadicgroup.com, LinkedIn and GitHub. A résumé with a phone number is sent privately, never committed.
-- **`/now/` carries its date** and is updated at least monthly. `/resume/` and its PDF change together: edit
-  `resume/index.html`, then print it to `resume/xavier-torgerson-resume.pdf` (Chrome, Letter, no headers; one page).
+- **`/now/` carries its date** and is updated at least monthly. `/resume/` and its PDF change together. The PDF is
+  built by the résumé builder (kept outside this repo, because its private copy carries a phone number) to the look in
+  `DESIGN.md`; its public engineering copy is `resume/xavier-torgerson-resume.pdf`, and `resume/index.html` carries the
+  same words.
 - The résumé, `/work/`, LinkedIn and `/about/` state the same titles and dates.
 
 ## Voice
