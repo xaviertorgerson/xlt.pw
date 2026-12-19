@@ -22,7 +22,10 @@ launched end to end. He is looking for his next team.
 
 ## Rules
 
-- Lead with who he is and what he has done, in his own words. "Engineer at heart" is his line and opens the site.
+- Lead with who he is, in his own words. "Engineer at heart" is his line and opens the site.
+- The top of anything (the opening, a headline, the résumé header, a link preview) says only what the page does not
+  say later. Google is told in the work and in Experience, never as "ex-Google" up top (Xavier, 2026-12-19: "I hate
+  the over self promotion of ex Google… at the very least it's communicated later").
 - Say what he wants once, plainly, near the end of the home page and on /now/: "I'm looking for my next team."
   Not in the opening, where it reads as a job grab.
 - Authority is a fact the reader can check: a number on the résumé, a launched product with a link, a public repo.
