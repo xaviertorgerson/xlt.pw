@@ -1,6 +1,6 @@
 # Xavier Torgerson
 
-> The personal site of Xavier Torgerson, a full-stack software engineer in San Francisco. He spent six years at Google on the analytics behind its ad deals and now runs Variadic Group (https://variadicgroup.com). The site holds his work, his writing, his résumé and his projects; his now page says what he is looking for next.
+> The personal site of Xavier Torgerson, a full-stack software engineer in San Francisco. He spent six years at Google on the analytics behind its ad deals and now makes his own products at Variadic Group (https://variadicgroup.com). The site holds his work, his writing, his résumé and his projects; he is looking for his next team, and his now page says what kind.
 
 ## About him
 
@@ -25,6 +25,7 @@
 ## Writing
 
 - [Writing](https://xlt.pw/writing/): posts, newest first. Feed: https://xlt.pw/feed.xml
+- [Put the agents on the board](https://xlt.pw/writing/put-the-agents-on-the-board.html): run AI agents the way a software team already runs, with GitHub as the place you watch it all.
 
 ## Elsewhere
 

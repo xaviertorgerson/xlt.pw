@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The source of og.png, the link preview. Jekyll skips files that start with _, so this is not published.
+     Render: serve the repo, then google-chrome --headless=new --window-size=1200,630 --screenshot=og.png http://localhost:8766/_og.html -->
+<style>
+@font-face { font-family: "Funnel Display"; src: url("/fonts/funnel-display-latin-wght-normal.woff2") format("woff2"); font-weight: 300 800; }
+@font-face { font-family: "Inter"; src: url("/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "JetBrains Mono"; src: url("/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { background: #f4f5f1; color: #16181d; position: relative; font-family: "Inter", sans-serif; }
+.grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(22,24,29,.11) 1.4px, transparent 1.6px); background-size: 30px 30px; }
+.text { position: absolute; left: 84px; top: 112px; width: 640px; }
+h1 { font: 650 96px/0.95 "Funnel Display", sans-serif; letter-spacing: -0.035em; margin: 0 0 36px; }
+p { font-size: 31px; line-height: 1.4; margin: 0; letter-spacing: -0.01em; }
+.site { position: absolute; left: 84px; bottom: 64px; font: 500 24px "JetBrains Mono", monospace; color: #087f5b; }
+svg { position: absolute; right: 64px; bottom: 70px; width: 430px; height: auto; }
+.tape { fill: none; stroke: #16181d; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.mark { stroke: #087f5b; stroke-width: 3; stroke-linecap: round; }
+.bot rect { fill: #087f5b; } .bot circle { fill: #f4f5f1; }
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="text">
+  <h1>Xavier<br>Torgerson</h1>
+  <p>Engineer at heart. Six years at Google on ads, now making my own products.</p>
+</div>
+<div class="site">xlt.pw</div>
+<svg viewBox="0 0 360 240" aria-hidden="true">
+  <path class="tape" d="M24 210 H140 V160 H80 V104 Q80 80 104 80 H196 V136 H252 V48 H330 V210 H250"/>
+  <path class="mark" d="M24 199 V221 M250 199 V221"/>
+  <g class="bot" transform="translate(250 210) rotate(180)"><rect x="-8" y="-6" width="16" height="12" rx="3.5"/><circle cx="5" cy="-3" r="1.5"/><circle cx="5" cy="3" r="1.5"/></g>
+</svg>
+</body>
+</html>

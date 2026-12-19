@@ -1,0 +1,7 @@
+# GitHub Pages builds this repo with Jekyll. These files are notes for whoever edits the site, not pages,
+# so they stay out of the build (without this, CLAUDE.md was live at xlt.pw/CLAUDE.html).
+exclude:
+  - CLAUDE.md
+  - README.md
+  - DESIGN.md
+  - STORY.md

@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
 <title>Xavier Torgerson</title>
 <meta name="description" content="Xavier Torgerson is a full-stack software engineer: six years at Google on the analytics behind its ad deals, now building products at Variadic Group. Work, writing and résumé.">
 <link rel="canonical" href="https://xlt.pw/">
@@ -16,51 +18,80 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://xlt.pw/#site", "url": "https://xlt.pw/", "name": "Xavier Torgerson", "author": {"@id": "https://xlt.pw/#me"}}, {"@type": "Person", "@id": "https://xlt.pw/#me", "name": "Xavier Torgerson", "url": "https://xlt.pw/", "jobTitle": "Software engineer", "description": "Full-stack software engineer in San Francisco: backend, data and AI. Six years at Google; founder of Variadic Group.", "email": "mailto:hello@variadicgroup.com", "address": {"@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/in/xaviertorgerson", "https://github.com/xaviertorgerson"], "worksFor": {"@type": "Organization", "@id": "https://variadicgroup.com/#org", "name": "Variadic Group", "url": "https://variadicgroup.com/"}, "alumniOf": [{"@type": "Organization", "name": "Google", "url": "https://about.google/"}, {"@type": "Organization", "name": "UPMC Enterprises"}, {"@type": "Organization", "name": "ZOLL Medical Corporation"}, {"@type": "CollegeOrUniversity", "name": "University of Pittsburgh", "url": "https://www.pitt.edu/"}], "knowsAbout": ["Backend engineering", "Data pipelines", "OLAP analytics", "Postgres", "TypeScript", "Python", "Angular", "NestJS", "Retrieval-augmented generation", "LLM evaluation", "AI coding agents", "Product engineering"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://xlt.pw/#site", "url": "https://xlt.pw/", "name": "Xavier Torgerson", "author": {"@id": "https://xlt.pw/#me"}}, {"@type": "Person", "@id": "https://xlt.pw/#me", "name": "Xavier Torgerson", "url": "https://xlt.pw/", "jobTitle": "Software engineer", "description": "Full-stack software engineer in San Francisco: backend, data and AI. Six years at Google, now making his own products at Variadic Group.", "email": "mailto:hello@variadicgroup.com", "address": {"@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/in/xaviertorgerson", "https://github.com/xaviertorgerson"], "worksFor": {"@type": "Organization", "@id": "https://variadicgroup.com/#org", "name": "Variadic Group", "url": "https://variadicgroup.com/"}, "alumniOf": [{"@type": "Organization", "name": "Google", "url": "https://about.google/"}, {"@type": "Organization", "name": "UPMC Enterprises"}, {"@type": "Organization", "name": "ZOLL Medical Corporation"}, {"@type": "CollegeOrUniversity", "name": "University of Pittsburgh", "url": "https://www.pitt.edu/"}], "knowsAbout": ["Backend engineering", "Data pipelines", "OLAP analytics", "Postgres", "TypeScript", "Python", "Angular", "NestJS", "Retrieval-augmented generation", "LLM evaluation", "AI coding agents", "Product engineering"]}]}</script>
 <link rel="stylesheet" href="/style.css">
 <link rel="alternate" type="application/atom+xml" title="Xavier Torgerson" href="/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
-<body>
+<body class="home">
 <header class="top">
   <a href="/">Xavier Torgerson</a>
-  <nav aria-label="Site"><a href="/work/">Work</a><a href="/writing/">Writing</a><a href="/projects/">Projects</a><a href="/about/">About</a></nav>
+  <nav aria-label="Site"><a href="/work/">Work</a><a href="/projects/">Projects</a><a href="/writing/">Writing</a><a href="/about/">About</a></nav>
 </header>
 <main>
-  <div class="intro">
-    <h1>Xavier Torgerson</h1>
-    <p>I’m Xavier, a full-stack software engineer in San Francisco. I build products end to end, from the pipelines and data underneath to the screens people use.</p>
-    <p>I spent six years at Google on the analytics behind its ad deals. Now I run <a href="https://variadicgroup.com">Variadic Group</a>, a small studio where I design, build and ship my own products, with AI agents writing much of the code. Here is my work, my writing and <a href="/now/">what I’m up to now</a>.</p>
+  <div class="hero">
+    <div>
+      <h1>Xavier Torgerson</h1>
+      <p>Engineer at heart. I like building things, even when that means power tools instead of code.</p>
+      <p>I spent six years at Google on the analytics behind its ad deals. Now I make my own products at <a href="https://variadicgroup.com">Variadic Group</a>.</p>
+      <p class="links"><a href="/resume/">Résumé</a> <a href="https://github.com/xaviertorgerson">GitHub</a> <a href="https://www.linkedin.com/in/xaviertorgerson">LinkedIn</a> <a href="mailto:hello@variadicgroup.com">hello@variadicgroup.com</a></p>
+    </div>
+    <svg class="track" viewBox="0 0 360 240" role="img" aria-label="A line-following course, start to finish">
+  <path class="tape" d="M24 210 H140 V160 H80 V104 Q80 80 104 80 H196 V136 H252 V48 H330 V210 H250"/>
+  <path class="mark" d="M24 199 V221 M250 199 V221"/>
+  <text class="lab" x="24" y="234" text-anchor="middle">start</text>
+  <text class="lab" x="250" y="234" text-anchor="middle">finish</text>
+  <g class="bot-go"><g class="bot"><rect x="-8" y="-6" width="16" height="12" rx="3.5"/><circle cx="5" cy="-3" r="1.5"/><circle cx="5" cy="3" r="1.5"/>
+    <animateMotion dur="9s" begin="0.6s" fill="freeze" rotate="auto" path="M24 210 H140 V160 H80 V104 Q80 80 104 80 H196 V136 H252 V48 H330 V210 H250"/></g></g>
+  <g class="bot-still"><g class="bot" transform="translate(250 210) rotate(180)"><rect x="-8" y="-6" width="16" height="12" rx="3.5"/><circle cx="5" cy="-3" r="1.5"/><circle cx="5" cy="3" r="1.5"/></g></g>
+</svg>
   </div>
 
   <section aria-labelledby="h-work">
-    <h2 id="h-work">Work</h2>
-    <ul class="list">
-      <li><a href="/work/#google">Any slice of $10B in five seconds</a><span>The analytics layer behind Google’s ad-deal reporting.</span></li>
-      <li><a href="/work/#heirloom">From a recipe card to a printed book</a><span>Heirloom, launched November 2026.</span></li>
-      <li><a href="/work/#factory">One engineer, a team of agents, and the checks that keep them honest</a><span>How Heirloom is built and shipped.</span></li>
+    <div class="label"><h2 id="h-work">Work</h2><a href="/work/">All of it, in detail</a></div>
+    <ul class="cards">
+      <li class="card"><a href="/work/#google"><svg viewBox="0 0 160 90" aria-hidden="true"><rect x="14" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="29" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="44" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="44" y="29" width="11" height="11" rx="2" opacity="1"/><rect x="44" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="44" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="59" y="14" width="11" height="11" rx="2" opacity="0.3"/><rect class="hot" x="59" y="29" width="11" height="11" rx="2" opacity="0.75"/><rect class="hot" x="59" y="44" width="11" height="11" rx="2" opacity="0.3"/><rect x="59" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="74" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="74" y="29" width="11" height="11" rx="2" opacity="0.5"/><rect x="74" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="74" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="89" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect class="hot" x="89" y="29" width="11" height="11" rx="2" opacity="0.35"/><rect x="89" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="89" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="104" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="119" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="14" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="29" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="44" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="134" y="59" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><path d="M10 78 H150" stroke="currentColor" stroke-width="1"/><path d="M10 8 V78" stroke="currentColor" stroke-width="1"/></svg><strong>Any slice of $10B in five seconds</strong><span>The reporting Google’s ad sellers ran their deals on.</span><span class="meta">Google · 2020–2026</span></a></li>
+      <li class="card"><a href="/work/#heirloom"><svg viewBox="0 0 160 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="22" width="52" height="38" rx="3" transform="rotate(-6 38 41)"/>
+  <path d="M20 36 H52 M20 44 H48 M20 52 H40" transform="rotate(-6 38 41)"/>
+  <path d="M74 45 H92 M86 39 L92 45 L86 51"/>
+  <path d="M102 26 Q118 20 128 28 V70 Q118 62 102 68 Z"/><path d="M154 26 Q138 20 128 28 V70 Q138 62 154 68 Z"/>
+  <path class="hot" d="M108 36 H122 M108 42 H120" stroke-width="2"/><rect class="hot" x="134" y="34" width="14" height="12" rx="1.5" stroke-width="1"/>
+</svg><strong>From a recipe card to a printed book</strong><span>Heirloom. Family recipes in, a hardcover cookbook out.</span><span class="meta">Variadic · 2026</span></a></li>
+      <li class="card"><a href="/work/#factory"><svg viewBox="0 0 160 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 46 H152"/>
+  <path d="M28 46 C40 46 40 20 52 20 H78 C90 20 90 46 102 46"/>
+  <path d="M46 46 C58 46 58 72 70 72 H104 C116 72 116 46 128 46"/>
+  <circle cx="62" cy="20" r="3.2" fill="var(--paper)"/><circle cx="84" cy="72" r="3.2" fill="var(--paper)"/>
+  <circle cx="28" cy="46" r="3.2" fill="var(--paper)"/><circle cx="46" cy="46" r="3.2" fill="var(--paper)"/>
+  <circle class="hot" cx="102" cy="46" r="4.2"/><circle class="hot" cx="128" cy="46" r="4.2"/>
+  <path class="hot" d="M98 34 l3 3 l6 -6 M124 34 l3 3 l6 -6" fill="none" stroke-width="1.8"/>
+</svg><strong>Shipping with a team of agents</strong><span>How Heirloom gets built, and what decides what merges.</span><span class="meta">Variadic · 2026</span></a></li>
     </ul>
-    <p class="note"><a href="/work/">All work</a></p>
-  </section>
-
-  <section aria-labelledby="h-writing">
-    <h2 id="h-writing">Writing</h2>
-    <!-- Newest first; the same list is on /writing/ and in /feed.xml. -->
-    <p class="empty">Nothing posted yet. The first piece is on its way.</p>
   </section>
 
   <section id="projects" aria-labelledby="h-projects">
-    <h2 id="h-projects">Projects</h2>
-    <ul class="list">
-      <li><a href="https://variadicgroup.com">Variadic Group</a><span>The company. Heirloom, New Tab and Focus Player are launched; CURVE 35 and Good Bones Soup Co. are staging. <a href="/projects/#variadic">Every product and its status</a></span></li>
-      <li><a href="/cold-sky/">Cold Sky</a><span>A research project on data centers in orbit: a gigawatt of AI compute, sized and costed against data centers on the ground. <a href="https://github.com/xaviertorgerson/cold-sky">Source</a></span></li>
-      <li><a href="/murmuration/">Murmuration</a><span>A flock of starlings simulated in your browser. <a href="https://github.com/xaviertorgerson/murmuration">Source</a></span></li>
-      <li><a href="/shadowlite/">Shadowlite</a><span>A roguelike in the dark. You see only what is lit.</span></li>
-      <li><a href="/downtown-101/">Downtown 101</a><span>101 places to eat in downtown Manhattan, as a checklist. <a href="https://github.com/xaviertorgerson/downtown-101">Source</a></span></li>
-      <li><a href="/storytelling.html">The Architecture of Story</a><span>A course in narrative craft.</span></li>
+    <div class="label"><h2 id="h-projects">Projects</h2><a href="/projects/">Everything, with where it stands</a></div>
+    <ul class="index">
+      <li><a class="name" href="https://variadicgroup.com">Variadic Group</a><span class="st launched">3 launched</span><p>My company. Heirloom, New Tab and Focus Player are out. CURVE 35 and Good Bones Soup Co. are next.</p></li>
+      <li><a class="name" href="/cold-sky/">Cold Sky</a><span class="st launched">launched</span><p>A gigawatt of AI compute in orbit, costed against data centers on the ground. <a href="https://github.com/xaviertorgerson/cold-sky">Source</a></p></li>
+      <li><a class="name" href="/murmuration/">Murmuration</a><span class="st launched">launched</span><p>Starlings, simulated on the GPU in your browser. <a href="https://github.com/xaviertorgerson/murmuration">Source</a></p></li>
+      <li><a class="name" href="/shadowlite/">Shadowlite</a><span class="st launched">launched</span><p>A roguelike where you only see what’s lit.</p></li>
+      <li><a class="name" href="/downtown-101/">Downtown 101</a><span class="st launched">launched</span><p>101 places to eat in downtown Manhattan. Tick them off. <a href="https://github.com/xaviertorgerson/downtown-101">Source</a></p></li>
+      <li><a class="name" href="/storytelling.html">The Architecture of Story</a><span class="st launched">launched</span><p>A course on how stories are put together.</p></li>
     </ul>
   </section>
+
+  <section aria-labelledby="h-writing">
+    <div class="label"><h2 id="h-writing">Writing</h2><a href="/writing/">All writing</a></div>
+    <!-- Newest first; the same list is on /writing/ and in /feed.xml. <li><time datetime="2026-11-15">2026-11-15</time><a href="/writing/slug.html">Title</a></li> -->
+    <ul class="log"><li><time datetime="2026-12-18">2026-12-18</time><a href="/writing/put-the-agents-on-the-board.html">Put the agents on the board</a></li></ul>
+  </section>
+  <aside class="cta" aria-label="Hiring">
+    <p>I’m looking for my next team. If yours is hiring, I’d like to hear what you’re building.</p>
+    <div class="actions"><a class="button" href="mailto:hello@variadicgroup.com">Email me</a><a href="/resume/xavier-torgerson-resume.pdf">Résumé (PDF)</a></div>
+  </aside>
 </main>
 <footer class="foot">
   <span>Xavier Torgerson · <a href="/resume/">Résumé</a> · <a href="/now/">Now</a></span>

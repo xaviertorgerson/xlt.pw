@@ -10,6 +10,9 @@ This repo is a hosting mechanism, not a place where projects are documented.
 - When adding a project, add its folder, one line in the Projects list in `index.html`, its address in
   `sitemap.xml` and one line in `llms.txt`. Do not add a section about it to this repo's `README.md`.
 - This README covers only the site itself: how it is served and how to add a post.
+- `DESIGN.md` holds the look as tokens (colors, type, spacing, components) and `style.css` is built on them; change
+  both together and run `npx @google/design.md lint DESIGN.md`. `STORY.md` holds what the pages mean: the reader is the
+  hero, Xavier is the guide. `_config.yml` keeps these notes out of the published site.
 - Every page can be found: a title that says what it is, a description, a canonical address, link-preview
   tags with an image (`og.png` when the page has none of its own), and a line in `sitemap.xml` and
   `llms.txt`. A page whose content is drawn by a script also carries that content as plain HTML.
@@ -34,6 +37,18 @@ xlt.pw is the person; [variadicgroup.com](https://variadicgroup.com) is the comp
 - **Single-operator tools** (Weather markets, Sidekick) appear on neither site.
 - **Private details stay off every page:** no phone number, personal email or home address. Public contact is
   hello@variadicgroup.com, LinkedIn and GitHub. A résumé with a phone number is sent privately, never committed.
-- **`/now/` carries its date** and is updated at least monthly. `/resume/` and its PDF change together: edit
-  `resume/index.html`, then print it to `resume/xavier-torgerson-resume.pdf` (Chrome, Letter, no headers; one page).
+- **`/now/` carries its date** and is updated at least monthly. `/resume/` and its PDF change together. The PDF is
+  built by the résumé builder (kept outside this repo, because its private copy carries a phone number) to the look in
+  `DESIGN.md`; its public engineering copy is `resume/xavier-torgerson-resume.pdf`, and `resume/index.html` carries the
+  same words.
 - The résumé, `/work/`, LinkedIn and `/about/` state the same titles and dates.
+
+## Voice
+
+- Write the way Xavier talks: plain, short, first person, a little dry. His own words from his first site are the
+  model: "Engineer at heart", "even when that means power tools instead of code".
+- Facts over adjectives. Say what a thing is and stop. No moral at the end of a story and no "what I learned" headings.
+- Leave out the patterns that read as machine-written: lists of three, "not X but Y", slogans, "-ing" tails that add
+  significance ("…showcasing his commitment"), "serves as", em dashes, and the same structure on every section.
+- Uneven is fine. Each page takes the shape its content needs: work gets drawings and stories, projects get an index
+  with status dots, writing gets a dated log.
