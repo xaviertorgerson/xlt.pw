@@ -12,7 +12,7 @@ This repo is a hosting mechanism, not a place where projects are documented.
 - This README covers only the site itself: how it is served and how to add a post.
 - `DESIGN.md` holds the look as tokens (colors, type, spacing, components) and `style.css` is built on them; change
   both together and run `npx @google/design.md lint DESIGN.md`. `STORY.md` holds what the pages mean: the reader is the
-  hero, Xavier is the guide. `_config.yml` keeps these notes out of the published site.
+  hero, Xavier is the guide. `.assetsignore` keeps these notes out of the published site (`_config.yml` does it for GitHub Pages).
 - Every page can be found: a title that says what it is, a description, a canonical address, link-preview
   tags with an image (`og.png` when the page has none of its own), and a line in `sitemap.xml` and
   `llms.txt`. A page whose content is drawn by a script also carries that content as plain HTML.
@@ -21,7 +21,7 @@ This repo is a hosting mechanism, not a place where projects are documented.
 - A project is published at one address. If it moves to its own domain, its folder here goes and the
   Projects list links to the new address.
 - Nothing on the site is invented: no made-up numbers, testimonials or claims. No trackers or ads.
-- Changes go in on a branch through a pull request to `main`. GitHub Pages publishes `main`.
+- Changes go in on a branch through a pull request to `main`. Cloudflare publishes `main`.
 
 ## What lives here, and what lives on variadicgroup.com
 

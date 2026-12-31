@@ -1,0 +1,8 @@
+{
+  // The whole site is this folder, minus what .assetsignore names. Nothing to build and no Worker code,
+  // so every request is a plain file, which Cloudflare serves free and without a limit.
+  // The addresses xlt.pw and www.xlt.pw are set in the Cloudflare dashboard, not here.
+  "name": "xlt-pw",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" }
+}

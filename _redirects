@@ -1,0 +1,3 @@
+# Cloudflare drops .html from addresses. The ones already shared keep it.
+/:page.html /:page 200
+/writing/:post.html /writing/:post 200

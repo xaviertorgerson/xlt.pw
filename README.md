@@ -1,7 +1,11 @@
 # xlt.pw
 
-Xavier Torgerson's personal site and writing, served by GitHub Pages from this repo (`CNAME` is
-`xlt.pw`; Cloudflare sits in front). Plain HTML and one stylesheet, nothing to build.
+Xavier Torgerson's personal site and writing, served by Cloudflare from this repo (the Worker `xlt-pw`,
+`wrangler.jsonc`). Plain HTML and one stylesheet, nothing to build. `.assetsignore` keeps the notes out of the site,
+and `_redirects` keeps the shared addresses that end in `.html`. To see it as Cloudflare serves it: `npx wrangler dev`.
+
+GitHub Pages stays on as the way back (`CNAME`, `_config.yml`). Once Cloudflare has served the site well for a while,
+turn Pages off and delete those two files.
 
 ## Hosted projects
 
@@ -28,7 +32,7 @@ for the home page and any page without its own.
 1. Copy `writing/_post-template.html` to `writing/<slug>.html` and fill in the capitals.
 2. Add it, newest first, to the lists in `index.html` and `writing/index.html` (replace the "Nothing
    posted yet" line the first time), and as an `<entry>` in `feed.xml`; set the feed's `<updated>`.
-3. Commit and push. Pages publishes in about a minute.
+3. Merge it to `main`. Cloudflare publishes it.
 
 ## Murmuration
 
