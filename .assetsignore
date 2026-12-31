@@ -1,0 +1,7 @@
+# Notes and drafts that stay out of the published site. Keep it in step with _config.yml while GitHub Pages is on.
+.*
+_*
+/*.md
+/CNAME
+/wrangler.jsonc
+node_modules

@@ -5,3 +5,4 @@ exclude:
   - README.md
   - DESIGN.md
   - STORY.md
+  - wrangler.jsonc
